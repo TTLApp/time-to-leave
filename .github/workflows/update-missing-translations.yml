@@ -14,7 +14,7 @@ jobs:
     - name: Setup python
       uses: actions/setup-python@v7
       with:
-        python-version: '3.9'
+        python-version: '3.14'
     - name: Write missing translation to file
       run: |
         python scripts/check_languages.py -output missing.md -report_summary -report_key_mismatch -report_missing_translations
