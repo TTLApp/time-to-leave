@@ -11,7 +11,9 @@ BASELINE_LANGUAGE = 'en'
 LANG_CONFIG_FILE = 'src/configs/app.config.mjs'
 SCOPE_KEY_TO_IGNORE = {'$Menu' : ['ttl-github']}
 
-LANG_SCOPE_KEY_TO_IGNORE = {'de-DE': {'$Preferences' : ['themes', 'hours-per-day'],
+LANG_SCOPE_KEY_TO_IGNORE = {'ar': {'$Preferences' : ['cadentStar', 'hours-per-day'],
+                                    '$Generic' : ['hours-on-invalid']},
+                             'de-DE': {'$Preferences' : ['themes', 'hours-per-day'],
                                       '$Menu' : ['export', 'import', 'ok'],
                                       '$DateUtil' : ['april', 'august', 'september', 'november']},
                              'pl': {'$Preferences' : ['cadentStar', 'hours-per-day'],
