@@ -1,6 +1,7 @@
 'use strict';
 
 const languages = {
+    'ar': 'العربية',
     'bn':'বাংলা',
     'ca': 'Catalàn',
     'de-DE': 'Deutsch',
